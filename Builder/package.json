@@ -10,10 +10,10 @@
     "lint:fix": "eslint . --fix"
   },
   "devDependencies": {
-    "@rhyster/eslint-config": "^2.0.43",
+    "@rhyster/eslint-config": "^2.0.44",
     "@types/async": "^3.2.26",
-    "@types/node": "^26.6.10",
-    "eslint": "^10.15.0",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.16.0",
     "typescript": "^6.0.3"
   },
   "dependencies": {
