@@ -30,6 +30,7 @@ local instances = {
     [2915] = true, -- Nexus-Point Xenas
     [2923] = true, -- Voidscar Arena
     [2993] = true, -- Altar of Fangs
+    [3062] = true, -- Thraegar's Stand
     -- Raids
     [1592] = true, -- Sporefall
     [2912] = true, -- The Voidspire
@@ -37,6 +38,8 @@ local instances = {
     [2939] = true, -- The Dreamrift
     [2987] = true, -- The Tidebound Grotto
     [3004] = true, -- The Venomous Abyss
+    [3051] = true, -- The Worldcore
+    [3086] = true, -- The Gearhold
     [3095] = true, -- The Unbinding of Kith'ix
     ---AUTO_GENERATED TAILING AutoLogging
 }

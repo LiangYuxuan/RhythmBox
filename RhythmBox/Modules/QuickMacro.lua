@@ -735,6 +735,7 @@ QM.MacroButtons.RandomHearthstone = {
         265100, -- Corewarden's Hearthstone
         281136, -- Hiveborne Hearthstone
         281615, -- Shadeweaver's Hearthstone
+        286474, -- Shan Hai Hearthstone
         288912, -- Wood-Cursed Hearthstone
         ---AUTO_GENERATED TAILING QuickMacroHearthstone
     },
@@ -754,6 +755,8 @@ QM.MacroButtons.RestoreHealth = {
     itemList = {
         ctrl = {
             ---AUTO_GENERATED LEADING QuickMacroConsumablesHealingPotions
+            288946, -- Transcendent Silvermoon Health Potion (Tier 2)
+            288945, -- Transcendent Silvermoon Health Potion (Tier 1)
             271884, -- Concentrated Silvermoon Health Potion (Tier 2)
             271883, -- Concentrated Silvermoon Health Potion (Tier 1)
             241304, -- Silvermoon Health Potion (Tier 2)
@@ -771,6 +774,8 @@ QM.MacroButtons.RestoreHealth = {
             224464, -- Demonic Healthstone
 
             ---AUTO_GENERATED LEADING QuickMacroConsumablesHealingPotions
+            288946, -- Transcendent Silvermoon Health Potion (Tier 2)
+            288945, -- Transcendent Silvermoon Health Potion (Tier 1)
             271884, -- Concentrated Silvermoon Health Potion (Tier 2)
             271883, -- Concentrated Silvermoon Health Potion (Tier 1)
             241304, -- Silvermoon Health Potion (Tier 2)
@@ -1144,6 +1149,7 @@ QM.MacroButtons.Consumable = {
             itemList = {
                 none = {
                     ---AUTO_GENERATED LEADING QuickMacroConsumablesRunes
+                    289753, -- Radiant Augment Rune
                     274797, -- Tidesworn Augment Rune
                     259085, -- Void-Touched Augment Rune
                     ---AUTO_GENERATED TAILING QuickMacroConsumablesRunes

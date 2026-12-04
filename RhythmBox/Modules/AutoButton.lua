@@ -107,6 +107,7 @@ local smartItemLists = {
     ['Rune'] = {
         entries = {
             ---AUTO_GENERATED LEADING AutoButtonSmartRune
+            { itemID = 289753 }, -- Radiant Augment Rune
             { itemID = 243191 }, -- Ethereal Augment Rune
             { itemID = 211495 }, -- Dreambound Augment Rune
             { itemID = 190384, condition = { lessThanLevel = 70 } }, -- Eternal Augment Rune
