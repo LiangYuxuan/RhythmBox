@@ -47,6 +47,12 @@ Database.MythicPlus = {
         challengeMapID = 541,
         mapID = 725,
         LFGDungeonID = 307,
+        portalSpellID = 1326101,
+    },
+    [592] = { -- Halls of Origination
+        challengeMapID = 592,
+        mapID = 644,
+        LFGDungeonID = 305,
     },
 
     -- Mists of Pandaria
@@ -618,6 +624,12 @@ Database.MythicPlus = {
         LFGDungeonID = 3190,
         shortName = "AOF",
         portalSpellID = 1286812,
+    },
+    [593] = { -- Thraegar's Stand
+        challengeMapID = 593,
+        mapID = 3062,
+        LFGDungeonID = 3407,
+        portalSpellID = 1326003,
     },
     ---AUTO_GENERATED TAILING DatabaseMythicPlus
 }
