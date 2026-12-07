@@ -1,3 +1,5 @@
+/* eslint-disable import-x/no-unused-modules */
+
 import Smart from './modules/AutoButton/Smart.ts';
 import MythicPlus from './modules/Database/MythicPlus.ts';
 import AutoLogging from './modules/Misc/AutoLogging.ts';

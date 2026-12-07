@@ -164,7 +164,10 @@ export const executeTasks = async (tasks: Task[], isForce: boolean) => {
     await getClient();
     await mapSeries(softTasks, async (task: Task) => {
         const {
-            key, fileDataIDs, localeFileDataIDs, handler,
+            key,
+            fileDataIDs,
+            localeFileDataIDs,
+            handler,
         } = task;
 
         console.info(Temporal.Now.instant().toString(), `[INFO]: Executing task ${key}`);

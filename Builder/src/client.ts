@@ -54,7 +54,10 @@ export const latestVersion = versions
     .filter((data): data is { product: string, version: Version, semver: Semver } => !!data.version)
     .reduce((prev, data) => {
         const {
-            major, minor, patch, build,
+            major,
+            minor,
+            patch,
+            build,
         } = data.semver;
 
         if (major > prev.semver.major) {
