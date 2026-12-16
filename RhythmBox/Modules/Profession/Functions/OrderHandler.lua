@@ -537,6 +537,14 @@ do
         [293420] = 2, -- Glimmer of Midnight Jewelcrafting Knowledge
         [293421] = 2, -- Glimmer of Midnight Leatherworking Knowledge
         [293422] = 2, -- Glimmer of Midnight Tailoring Knowledge
+        [293686] = 1, -- Flicker of Midnight Alchemy Knowledge
+        [293687] = 1, -- Flicker of Midnight Blacksmithing Knowledge
+        [293688] = 1, -- Flicker of Midnight Enchanting Knowledge
+        [293689] = 1, -- Flicker of Midnight Engineering Knowledge
+        [293690] = 1, -- Flicker of Midnight Inscription Knowledge
+        [293691] = 1, -- Flicker of Midnight Jewelcrafting Knowledge
+        [293692] = 1, -- Flicker of Midnight Leatherworking Knowledge
+        [293693] = 1, -- Flicker of Midnight Tailoring Knowledge
         ---AUTO_GENERATED TAILING ProfessionKnowledgeItem
     }
 
