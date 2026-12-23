@@ -5,7 +5,6 @@ import type { Task } from '../../task.ts';
 interface Item {
     id: number,
     name: string,
-    value: number,
 }
 
 interface Expansion {
@@ -15,7 +14,7 @@ interface Expansion {
 
 const task: Task = {
     key: 'ProfessionKnowledgeItem',
-    version: 1,
+    version: 2,
     fileDataIDs: [
         1729547, // dbfilesclient/uiexpansiondisplayinfo.db2
         1394440, // dbfilesclient/globalstrings.db2
@@ -63,7 +62,6 @@ const task: Task = {
                 expansionData[expansionID]?.items.push({
                     id,
                     name: display,
-                    value: display.startsWith('Flicker of ') ? 1 : 2,
                 });
             }
         });
@@ -73,7 +71,7 @@ const task: Task = {
             .map((expansion) => {
                 const text = `-- ${expansion.name}`;
                 const itemsText = expansion.items
-                    .map((item) => `[${item.id.toString()}] = ${item.value.toString()}, -- ${item.name}`)
+                    .map((item) => `[${item.id.toString()}] = true, -- ${item.name}`)
                     .join('\n');
                 return `${text}\n${itemsText}`;
             })
