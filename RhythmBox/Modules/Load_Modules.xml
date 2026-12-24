@@ -12,4 +12,6 @@
 
 	<Script file='AutoButton.lua'/>
 	<Script file='QuickMacro.lua'/>
+
+	<Script file='Install.lua'/>
 </Ui>

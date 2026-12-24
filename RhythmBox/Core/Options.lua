@@ -33,7 +33,9 @@ R.Options = {
                     name = "全部设置",
                     hidden = not R.isDeveloper,
                     func = function()
-                        -- TODO
+                        ---@type RhythmBoxInstall
+                        local I = R:GetModule('Install')
+                        I:InstallAll()
                     end,
                 },
                 DeveloperConsole = {
