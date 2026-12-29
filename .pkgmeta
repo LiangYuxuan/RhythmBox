@@ -24,6 +24,7 @@ externals:
     commit: default
   RhythmBox/Libs/LibDataBroker: https://github.com/tekkub/libdatabroker-1-1
   RhythmBox/Libs/LibDBIcon-1.0: https://repos.curseforge.com/wow/libdbicon-1-0/trunk/LibDBIcon-1.0
+  RhythmBox/Libs/LibDeflate: https://github.com/SafeteeWoW/LibDeflate
   RhythmBox/Libs/LibKeystone: https://github.com/BigWigsMods/LibKeystone.git/LibKeystone
   RhythmBox/Libs/LibRangeCheck-3.0: https://github.com/WeakAuras/LibRangeCheck-3.0.git/LibRangeCheck-3.0
   RhythmBox/Libs/LibRealmInfo: https://github.com/janekjl/LibRealmInfo
